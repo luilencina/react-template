@@ -1,6 +1,12 @@
 import React from "react";
 
+
 export const Navigation = (props) => {
+
+  const openInNewTab = (url) => {
+    window.open(url, "_blank", "noreferrer");
+  };
+  
   return (
     <nav id="menu" className="navbar navbar-default navbar-fixed-top">
       <div className="container">
@@ -17,8 +23,8 @@ export const Navigation = (props) => {
             <span className="icon-bar"></span>{" "}
             <span className="icon-bar"></span>{" "}
           </button>
-          <a className="navbar-brand page-scroll" href="#page-top">
-            React Landing Page
+          <a className="navbar-brand page-scroll" href="/">
+            <img src="img/logo.png" className="styled-logo"/>
           </a>{" "}
         </div>
 
@@ -26,41 +32,31 @@ export const Navigation = (props) => {
           className="collapse navbar-collapse"
           id="bs-example-navbar-collapse-1"
         >
-          <ul className="nav navbar-nav navbar-right">
-            <li>
-              <a href="#features" className="page-scroll">
-                Features
-              </a>
-            </li>
+          <ul className="nav navbar-nav navbar-right ul-limited">
             <li>
               <a href="#about" className="page-scroll">
-                About
+                Sobre nós
               </a>
             </li>
             <li>
               <a href="#services" className="page-scroll">
-                Services
+                para sua empresa
               </a>
             </li>
             <li>
-              <a href="#portfolio" className="page-scroll">
-                Gallery
+              <a href="#services" className="page-scroll">
+                para você
               </a>
             </li>
-            <li>
-              <a href="#testimonials" className="page-scroll">
-                Testimonials
-              </a>
+            <li className="mr-2">
+              <button className="btn btn-custom btn-outlined btn-lg page-scroll" onClick={() => openInNewTab("/")}>
+                 Acessar conta
+              </button>
             </li>
             <li>
-              <a href="#team" className="page-scroll">
-                Team
-              </a>
-            </li>
-            <li>
-              <a href="#contact" className="page-scroll">
-                Contact
-              </a>
+              <button className="btn btn-custom btn-lg page-scroll" onClick={() => openInNewTab("/")}>
+                Abrir conta
+              </button>
             </li>
           </ul>
         </div>

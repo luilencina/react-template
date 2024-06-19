@@ -1,0 +1,18 @@
+:root{
+    --background-color: #575757;
+    --white-color: #ffff;
+    --white-background: #ffff;
+    --background-linear-color: linear-gradient(50deg, #8f6c2f 0%, #FFFFFF00 100%);
+    --background-overlay: linear-gradient(60deg, #8f6c2f 0%, #0000 100%);
+    --background-gallery: linear-gradient(180deg, #d5af51 0%, #8f6c2f 100%);
+    --background-contact: linear-gradient(140deg, #575757 0%, #575757 65%);
+    --primary-text: #d5af51;
+    --primary-color: #d5af51;
+    --paragraph-color: #575757;
+    --menu-header-color: #fff;
+    --menu-header-text: #575757;
+    --btn-color: #d5af51;
+    --btn-hover: #c69b53;
+    --primary-color: #d5af51;
+    --background-second: #fff;
+}

@@ -4166,7 +4166,6 @@ select[multiple].input-group-sm > .input-group-btn > .btn {
 .navbar {
   position: relative;
   min-height: 50px;
-  margin-bottom: 20px;
   border: 1px solid transparent;
 }
 @media (min-width: 768px) {
@@ -4251,7 +4250,7 @@ select[multiple].input-group-sm > .input-group-btn > .btn {
 }
 .navbar-fixed-top,
 .navbar-fixed-bottom {
-  position: fixed;
+  position: sticky;
   right: 0;
   left: 0;
   z-index: 1030;
@@ -4476,17 +4475,17 @@ select[multiple].input-group-sm > .input-group-btn > .btn {
 @media (min-width: 768px) {
   .navbar-text {
     float: left;
-    margin-right: 15px;
-    margin-left: 15px;
   }
 }
 @media (min-width: 768px) {
   .navbar-left {
-    float: left !important;
+    float: right !important;
+    display: flex;
+    align-items: center;
   }
   .navbar-right {
     float: right !important;
-    margin-right: -15px;
+    margin-right: -5%;
   }
   .navbar-right ~ .navbar-right {
     margin-right: 0;

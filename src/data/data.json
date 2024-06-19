@@ -1,184 +1,116 @@
 {
   "Header": {
-    "title": "We are a Landing Page",
-    "paragraph": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sed commodo nibh ante facilisis bibendum."
+    "title": "A revolução",
+    "title2": "Financeira digital",
+    "title3": "ao seu",
+    "title4": "Alcance"
   },
   "About": {
-    "paragraph": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "paragraph": "Somos uma equipe apaixonada por simplificar o universo financeiro. Como banco digital inovador, estamos comprometidos em oferecer conveniência, transparência e segurança em cada transação. Nossa missão é capacitar nossos clientes a alcançarem seus objetivos financeiros de forma inteligente e acessível. Com tecnologia de ponta e um atendimento excepcional, estamos redefinindo a maneira como as pessoas lidam com suas finanças. Junte-se a nós nesta jornada rumo a uma experiência bancária mais simples e eficiente.",
     "Why": [
-      "Lorem ipsum dolor",
-      "Tempor incididunt",
-      "Lorem ipsum dolor",
-      "Incididunt ut labore"
+      "Digital",
+      "Tecnológico",
+      "Seguro",
+      "Prático"
     ],
     "Why2": [
-      "Aliquip ex ea commodo",
-      "Lorem ipsum dolor",
-      "Exercitation ullamco",
-      "Lorem ipsum dolor"
+      "Acessível",
+      "Disruptivo",
+      "Moderno",
+      "Inclusivo"
     ]
   },
-  "Gallery": [
-    {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/01-large.jpg",
-      "smallImage": "img/portfolio/01-small.jpg"
-    },
-    {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/02-large.jpg",
-      "smallImage": "img/portfolio/02-small.jpg"
-    },
-    {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/03-large.jpg",
-      "smallImage": "img/portfolio/03-small.jpg"
-    },
-    {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/04-large.jpg",
-      "smallImage": "img/portfolio/04-small.jpg"
-    },
-    {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/05-large.jpg",
-      "smallImage": "img/portfolio/05-small.jpg"
-    },
-    {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/06-large.jpg",
-      "smallImage": "img/portfolio/06-small.jpg"
-    },
-    {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/07-large.jpg",
-      "smallImage": "img/portfolio/07-small.jpg"
-    },
-    {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/08-large.jpg",
-      "smallImage": "img/portfolio/08-small.jpg"
-    },
-    {
-      "title": "Project Title",
-      "largeImage": "img/portfolio/09-large.jpg",
-      "smallImage": "img/portfolio/09-small.jpg"
-    }
-  ],
-  "Services": [
-    {
-      "icon": "fa fa-wordpress",
-      "name": "Lorem ipsum dolor",
-      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
-    },
-    {
-      "icon": "fa fa-cart-arrow-down",
-      "name": "Consectetur adipiscing",
-      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
-    },
-    {
-      "icon": "fa fa-cloud-download",
-      "name": "Lorem ipsum dolor",
-      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
-    },
-    {
-      "icon": "fa fa-language",
-      "name": "Consectetur adipiscing",
-      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
-    },
-    {
-      "icon": "fa fa-plane",
-      "name": "Lorem ipsum dolor",
-      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
-    },
-    {
-      "icon": "fa fa-pie-chart",
-      "name": "Consectetur adipiscing",
-      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
-    }
-  ],
-  "Testimonials": [
-    {
-      "img": "img/testimonials/01.jpg",
-      "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
-      "name": "John Doe"
-    },
-    {
-      "img": "img/testimonials/02.jpg",
-      "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
-      "name": "Johnathan Doe"
-    },
-    {
-      "img": "img/testimonials/03.jpg",
-      "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
-      "name": "John Doe"
-    },
-    {
-      "img": "img/testimonials/04.jpg",
-      "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
-      "name": "Johnathan Doe"
-    },
-    {
-      "img": "img/testimonials/05.jpg",
-      "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
-      "name": "John Doe"
-    },
-    {
-      "img": "img/testimonials/06.jpg",
-      "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
-      "name": "Johnathan Doe"
-    }
-  ],
-  "Team": [
-    {
-      "img": "img/team/01.jpg",
-      "name": "John Doe",
-      "job": "Director"
-    },
-    {
-      "img": "img/team/02.jpg",
-      "name": "Mike Doe",
-      "job": "Senior Designer"
-    },
-    {
-      "img": "img/team/03.jpg",
-      "name": "Jane Doe",
-      "job": "Senior Designer"
-    },
-    {
-      "img": "img/team/04.jpg",
-      "name": "Karen Doe",
-      "job": "Project Manager"
-    }
-  ],
   "Contact": {
-    "address": "4321 California St, San Francisco, CA 12345 ",
-    "phone": "+1 123 456 1234",
-    "email": "info@company.com",
-    "facebook": "fb.com",
-    "twitter": "twitter.com",
-    "youtube": "youtube.com"
+    "line1": {
+      "address": "Av. governador Dantes Martins de Oliveira",
+      "cnpj": "55.465.576/0001-16",
+      "cep": "78.050-889",
+      "city": "Cuiaba, MT"
+    },
+    "about": {
+      "link1": "#about",
+      "title1": "Sobre nós",
+      
+      "link2": "/",
+      "title2": "Trabalhe conosco",
+
+      "link3": "#contact",
+      "title3": "Contato"
+    },
+    "products": {
+      "link1": "sobre nos",
+      "title1": "Conta Digital",
+      
+      "link2": "#services",
+      "title2": "Para sua empresa",
+
+      "link3": "#services",
+      "title3": "Para você",
+
+      "link4": "contato",
+      "title4": "Contrato Pessoa Física",
+
+      "link5": "contato",
+      "title5": "Contrato Pessoa Jurídica"
+    },
+    "lgpd": {
+      "link1": "sobre nos",
+      "title1": "Política de Segurança Cibernética",
+      
+      "link2": "trabalhe conosco",
+      "title2": "Política de Proteção de Dados Pessoais",
+
+      "link3": "contato",
+      "title3": "Política de Privacidade e Termos de Uso",
+
+      "link4": "contato",
+      "title4": "Canal de Ouvidoria"
+    },
+    "facebook": "",
+    "whatsapp": "https://wa.me//",
+    "linkedin": "",
+    "instagram": "",
+    "email": "sac@k2imobank.com"
+    
   },
-  "Features": [
-    {
-      "icon": "fa fa-comments-o",
-      "title": "Lorem ipsum",
-      "text": "Lorem ipsum dolor sit amet placerat facilisis felis mi in tempus eleifend pellentesque natoque etiam."
-    },
-    {
-      "icon": "fa fa-bullhorn",
-      "title": "Lorem ipsum",
-      "text": "Lorem ipsum dolor sit amet placerat facilisis felis mi in tempus eleifend pellentesque natoque etiam."
-    },
-    {
-      "icon": "fa fa-group",
-      "title": "Lorem ipsum",
-      "text": "Lorem ipsum dolor sit amet placerat facilisis felis mi in tempus eleifend pellentesque natoque etiam."
-    },
-    {
-      "icon": "fa fa-magic",
-      "title": "Lorem ipsum",
-      "text": "Lorem ipsum dolor sit amet placerat facilisis felis mi in tempus eleifend pellentesque natoque etiam."
-    }
-  ]
+  "Services": {
+    "line": [
+      {
+        "icon": "fa fa-file-text",
+        "name": "Conta digital",
+        "text": "Conveniência e eficiência ao seu alcance, sem filas e sem complicações."
+      },
+      {
+        "icon": "fa fa-money",
+        "name": "Área PIX",
+        "text": "Pagamentos e transferências instantâneas, 24/7, para uma vida financeira mais prática e segura."
+      },
+      {
+        "icon": "fa fa-users",
+        "name": "Conta PF e Conta PJ",
+        "text": "Tenha tudo em um só lugar controle sua vida financeira e de sua empresa de forma rápida e segura"
+      }
+    ],
+    "line2": [
+      {
+        "icon": "fa fa-bar-chart",
+        "name": "Investimentos",
+        "text": "Explore novas oportunidades e potencialize seus investimentos conosco! Oportunidades de investimento seguras e atrativas para fazer seu dinheiro crescer."
+      },
+      {
+        "icon": "fa fa-users",
+        "name": "Empréstimos",
+        "text": "Desbloqueie novas possibilidades com nossos empréstimos! Oferecemos soluções ágeis e flexíveis para suas necessidades financeiras. Com taxas competitivas e processos simplificados, estamos aqui para ajudar você a realizar seus planos. Descubra como podemos tornar seus objetivos uma realidade."
+      }
+    ]
+  },
+  "Features": {
+    "title": "Ser digital é descomplicar o seu dia a dia"
+  },
+  "Team": {
+    "paragraph": "Uma conta Segura, fácil de abrir e com recursos poderosos que economizam seu tempo!"
+  },
+  "Gallery": {
+    "title": "Baixe o app da K2 e abra sua conta em poucos minutos"
+  }
 }

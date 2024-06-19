@@ -2,24 +2,25 @@ import React from "react";
 
 export const Features = (props) => {
   return (
-    <div id="features" className="text-center">
-      <div className="container">
-        <div className="col-md-10 col-md-offset-1 section-title">
-          <h2>Features</h2>
-        </div>
-        <div className="row">
-          {props.data
-            ? props.data.map((d, i) => (
-                <div key={`${d.title}-${i}`} className="col-xs-6 col-md-3">
-                  {" "}
-                  <i className={d.icon}></i>
-                  <h3>{d.title}</h3>
-                  <p>{d.text}</p>
-                </div>
-              ))
-            : "Loading..."}
+    <header id="header">
+      <div className="intro2">
+        <div className="overlay">
+          <div className="container">
+            <div className="row">
+              <div className="col-md-6 col-md-offset-2 col-xs-12 intro2-text">
+                <h1>
+                  {props.data ? props.data.title : "Loading"}
+                  <span></span>
+                </h1>
+                <p></p>
+                {" "}
+              </div>
+              <div className="col-md-6 col-xs-12 col-md-offset-2">
+              </div>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
+    </header>
   );
 };

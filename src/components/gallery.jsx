@@ -1,34 +1,27 @@
-import { Image } from "./image";
 import React from "react";
 
 export const Gallery = (props) => {
+
+  const openInNewTab = (url) => {
+    window.open(url, "_blank", "noreferrer");
+  };
+  
   return (
-    <div id="portfolio" className="text-center">
+    <div id="gallery">
       <div className="container">
-        <div className="section-title">
-          <h2>Gallery</h2>
-          <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit duis sed
-            dapibus leonec.
-          </p>
+        <div className="row d-flex">
+        <div className="col-xs-12 col-md-6">
+            <div className="about-text">
+              <h2>{props.data ? props.data.title : "loading..."}</h2>
+              <button className="btn btn-custom btn-outlined-white btn-lg page-scroll" onClick={() => openInNewTab("/")}>
+                  Abra sua conta
+                </button>
+            </div>
         </div>
-        <div className="row">
-          <div className="portfolio-items">
-            {props.data
-              ? props.data.map((d, i) => (
-                  <div
-                    key={`${d.title}-${i}`}
-                    className="col-sm-6 col-md-4 col-lg-4"
-                  >
-                    <Image
-                      title={d.title}
-                      largeImage={d.largeImage}
-                      smallImage={d.smallImage}
-                    />
-                  </div>
-                ))
-              : "Loading..."}
-          </div>
+        <div className="col-xs-12 col-md-6">
+          {" "}
+          <img src="img/aeja-arco.png" className="img-responsive" alt="" />{" "}
+        </div>
         </div>
       </div>
     </div>
