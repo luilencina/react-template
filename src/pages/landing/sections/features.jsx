@@ -2,25 +2,25 @@ import React from "react";
 
 export const Features = (props) => {
   return (
-    <header id="header">
+    <section id="features" aria-labelledby="features-title">
       <div className="intro2">
         <div className="overlay">
-          <div className="container">
+          <div
+            className="container py-5"
+            style={{ paddingTop: "10%", paddingBottom: "10%" }}
+          >
             <div className="row">
               <div className="col-md-6 col-md-offset-2 col-xs-12 intro2-text">
-                <h1>
+                <h2 id="features-title">
                   {props.data ? props.data.title : "Loading"}
-                  <span></span>
-                </h1>
-                <p></p>
-                {" "}
+                </h2>
+                <p></p>{" "}
               </div>
-              <div className="col-md-6 col-xs-12 col-md-offset-2">
-              </div>
+              <div className="col-md-6 col-xs-12 col-md-offset-2"></div>
             </div>
           </div>
         </div>
       </div>
-    </header>
+    </section>
   );
 };

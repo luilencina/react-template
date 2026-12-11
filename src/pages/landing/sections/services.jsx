@@ -2,10 +2,10 @@ import React from "react";
 
 export const Services = (props) => {
   return (
-    <div id="services" className="text-center">
+    <section id="services" className="text-center" aria-labelledby="services-title">
       <div className="container">
         <div className="section-title">
-          <h2>para você e para sua empresa</h2>
+          <h2 id="services-title">Nossos serviços</h2>
         </div>
         <div className="row d-flex-start">
           {props.data
@@ -36,6 +36,6 @@ export const Services = (props) => {
             : "loading"}
         </div>
       </div>
-    </div>
+    </section>
   );
 };

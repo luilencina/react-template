@@ -1,3 +1,23 @@
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+#header,
+#about,
+#services,
+#features,
+#team,
+#gallery,
+#contact {
+  scroll-margin-top: 85px;
+}
+
 @media screen and (max-width: 400px) {
   #features {
     width: 100%;
@@ -6,7 +26,6 @@
   #services,
   #testimonials,
   #team,
-  #app,
   #gallery,
   #contact {
     width: 100%;

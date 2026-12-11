@@ -1,36 +1,26 @@
 {
   "Header": {
-    "title": "A revolução",
-    "title2": "Financeira digital",
-    "title3": "ao seu",
-    "title4": "Alcance"
+    "title": "Lorem ipsum",
+    "title2": "dolor sit amet",
+    "title3": "consectetur",
+    "title4": "adipiscing elit"
   },
   "About": {
-    "paragraph": "Somos uma equipe apaixonada por simplificar o universo financeiro. Como banco digital inovador, estamos comprometidos em oferecer conveniência, transparência e segurança em cada transação. Nossa missão é capacitar nossos clientes a alcançarem seus objetivos financeiros de forma inteligente e acessível. Com tecnologia de ponta e um atendimento excepcional, estamos redefinindo a maneira como as pessoas lidam com suas finanças. Junte-se a nós nesta jornada rumo a uma experiência bancária mais simples e eficiente.",
-    "Why": [
-      "Digital",
-      "Tecnológico",
-      "Seguro",
-      "Prático"
-    ],
-    "Why2": [
-      "Acessível",
-      "Disruptivo",
-      "Moderno",
-      "Inclusivo"
-    ]
+    "paragraph": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
+    "Why": ["Lorem ipsum", "Dolor sit amet", "Consectetur", "Adipiscing elit"],
+    "Why2": ["Sed do eiusmod", "Tempor incididunt", "Ut labore", "Et dolore"]
   },
   "Contact": {
     "line1": {
-      "address": "Av. governador Dantes Martins de Oliveira",
-      "cnpj": "55.465.576/0001-16",
-      "cep": "78.050-889",
-      "city": "Cuiaba, MT"
+      "address": "Rua Exemplo, 123",
+      "cnpj": "00.000.000/0000-00",
+      "cep": "00000-000",
+      "city": "Cidade Exemplo, UF"
     },
     "about": {
       "link1": "#about",
       "title1": "Sobre nós",
-      
+
       "link2": "/",
       "title2": "Trabalhe conosco",
 
@@ -38,79 +28,81 @@
       "title3": "Contato"
     },
     "products": {
-      "link1": "sobre nos",
-      "title1": "Conta Digital",
-      
+      "link1": "#services",
+      "title1": "Solução 1",
+
       "link2": "#services",
-      "title2": "Para sua empresa",
+      "title2": "Solução 2",
 
       "link3": "#services",
-      "title3": "Para você",
+      "title3": "Solução 3",
 
-      "link4": "contato",
-      "title4": "Contrato Pessoa Física",
+      "link4": "#services",
+      "title4": "Solução 4",
 
-      "link5": "contato",
-      "title5": "Contrato Pessoa Jurídica"
+      "link5": "#services",
+      "title5": "Solução 5"
     },
     "lgpd": {
       "link1": "sobre nos",
       "title1": "Política de Segurança Cibernética",
-      
+
       "link2": "trabalhe conosco",
       "title2": "Política de Proteção de Dados Pessoais",
 
       "link3": "contato",
-      "title3": "Política de Privacidade e Termos de Uso",
+      "title3": "Política de Privacidade",
 
       "link4": "contato",
-      "title4": "Canal de Ouvidoria"
+      "title4": "Canal de Atendimento",
+
+      "link5": "#contact",
+      "title5": "Perguntas frequentes"
     },
     "facebook": "",
     "whatsapp": "https://wa.me//",
     "linkedin": "",
     "instagram": "",
-    "email": "sac@k2imobank.com"
-    
+    "email": "contato@exemplo.com"
   },
   "Services": {
     "line": [
       {
         "icon": "fa fa-file-text",
-        "name": "Conta digital",
-        "text": "Conveniência e eficiência ao seu alcance, sem filas e sem complicações."
+        "name": "Lorem ipsum",
+        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore."
       },
       {
-        "icon": "fa fa-money",
-        "name": "Área PIX",
-        "text": "Pagamentos e transferências instantâneas, 24/7, para uma vida financeira mais prática e segura."
+        "icon": "fa fa-lightbulb-o",
+        "name": "Dolor sit amet",
+        "text": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
       },
       {
         "icon": "fa fa-users",
-        "name": "Conta PF e Conta PJ",
-        "text": "Tenha tudo em um só lugar controle sua vida financeira e de sua empresa de forma rápida e segura"
+        "name": "Consectetur adipiscing",
+        "text": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur."
       }
     ],
     "line2": [
       {
         "icon": "fa fa-bar-chart",
-        "name": "Investimentos",
-        "text": "Explore novas oportunidades e potencialize seus investimentos conosco! Oportunidades de investimento seguras e atrativas para fazer seu dinheiro crescer."
+        "name": "Sed do eiusmod",
+        "text": "Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
       },
       {
-        "icon": "fa fa-users",
-        "name": "Empréstimos",
-        "text": "Desbloqueie novas possibilidades com nossos empréstimos! Oferecemos soluções ágeis e flexíveis para suas necessidades financeiras. Com taxas competitivas e processos simplificados, estamos aqui para ajudar você a realizar seus planos. Descubra como podemos tornar seus objetivos uma realidade."
+        "icon": "fa fa-cogs",
+        "name": "Tempor incididunt",
+        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation."
       }
     ]
   },
   "Features": {
-    "title": "Ser digital é descomplicar o seu dia a dia"
+    "title": "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
   },
   "Team": {
-    "paragraph": "Uma conta Segura, fácil de abrir e com recursos poderosos que economizam seu tempo!"
+    "paragraph": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
   },
   "Gallery": {
-    "title": "Baixe o app da K2 e abra sua conta em poucos minutos"
+    "title": "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
   }
 }

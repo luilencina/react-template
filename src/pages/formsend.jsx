@@ -1,6 +1,7 @@
 import React from "react";
 import { useState } from "react";
 import emailjs from "emailjs-com";
+import { Button } from "../components/ui/button";
 
 const initialState = {
   name: "",
@@ -46,7 +47,7 @@ const Formsend = () => {
             id="name"
             name="name"
             className="form-control"
-            placeholder="Name"
+            placeholder="Seu nome"
             required
             onChange={handleChange}
           />
@@ -58,16 +59,16 @@ const Formsend = () => {
             id="message"
             className="form-control"
             rows="4"
-            placeholder="Message"
+            placeholder="Sua mensagem"
             required
             onChange={handleChange}
           ></textarea>
           <p className="help-block text-danger"></p>
           </div>
           <div id="success"></div>
-            <button type="submit" className="btn btn-custom btn-lg">
-              Send Message
-            </button>
+            <Button type="submit" size="lg" className="btn-custom">
+              Enviar mensagem
+            </Button>
     </div>
         </div>
         </form>
@@ -75,7 +76,7 @@ const Formsend = () => {
       <div className="col-xs-12 col-md-6">
         <div className="col-xs-12 col-md-6">
           {" "}
-          <img src="img/aeja-arco.png" className="img-responsive" alt="" />{" "}
+          <img src="img/bout.jpg" className="img-responsive" alt="" />{" "}
         </div>
       </div>
     </div>

@@ -1,4 +1,4 @@
-@import './theme.css';
+@import "./theme.css";
 
 body,
 html {
@@ -6,6 +6,7 @@ html {
   text-rendering: optimizeLegibility !important;
   -webkit-font-smoothing: antialiased !important;
   color: var(--paragraph-color);
+  background-color: var(--page-background);
   font-weight: 400;
   width: 100% !important;
   height: 100% !important;
@@ -47,6 +48,7 @@ p.intro {
 a {
   color: var(--primary-text);
   font-weight: 400;
+  margin: 0 !important;
 }
 a:hover,
 a:focus {
@@ -60,8 +62,8 @@ ol {
 ul,
 ol {
   padding: 0;
-  webkit-padding: 0;
-  moz-padding: 0;
+  -webkit-padding: 0;
+  -moz-padding: 0;
 }
 hr {
   height: 2px;
@@ -73,7 +75,7 @@ hr {
   border: 0;
 }
 
-#form{
+#form {
   height: 80vh;
   display: flex;
   justify-content: center;
@@ -82,25 +84,25 @@ hr {
 
 /* scrollbar personalize */
 body::-webkit-scrollbar {
-  width: 5px;               /* width of the entire scrollbar */
+  width: 5px; /* width of the entire scrollbar */
 }
 
 body::-webkit-scrollbar-track {
-  background: var(--menu-header-color);        /* color of the tracking area */
+  background: var(--menu-header-color); /* color of the tracking area */
 }
 
 body::-webkit-scrollbar-thumb {
-  background-color: var(--primary-color);    /* color of the scroll thumb */
-  border-radius: 100px;       /* roundness of the scroll thumb */
-  border: 1px solid var(--primary-color);  /* creates padding around scroll thumb */
+  background-color: var(--primary-color); /* color of the scroll thumb */
+  border-radius: 100px; /* roundness of the scroll thumb */
+  border: 1px solid var(--primary-color); /* creates padding around scroll thumb */
 }
 
-.pt-2{
+.pt-2 {
   padding-top: 2%;
 }
 
 /* Container site */
-#rootApp{
+#rootApp {
   display: flex;
   flex-direction: column;
 }
@@ -177,6 +179,10 @@ body::-webkit-scrollbar-thumb {
 .navbar-default .navbar-toggle:hover > .icon-bar {
   background-color: var(--background-color);
 }
+section {
+  padding-top: 5%;
+  padding-bottom: 5%;
+}
 .section-title {
   margin-bottom: 70px;
 }
@@ -199,37 +205,37 @@ body::-webkit-scrollbar-thumb {
   font-size: 18px;
 }
 
-.btn-white{
-  background-color: white!important;
-  color: var(--btn-color)!important;
+.btn-white {
+  background-color: var(--white-background) !important;
+  color: var(--btn-color) !important;
 }
 
-.btn-outlined-white{
-  border: 1px solid white!important;
-  background-color: transparent!important;
-  color: var(--white-color)!important;
+.btn-outlined-white {
+  border: 1px solid white !important;
+  background-color: transparent !important;
+  color: var(--white-color) !important;
 }
 
-.btn-outlined-white:hover{
-  background-color: var(--white-background)!important;
-  color: var(--btn-color)!important;
+.btn-outlined-white:hover {
+  background-color: var(--white-background) !important;
+  color: var(--btn-color) !important;
 }
 
-.btn-outlined{
-  border: 1px solid var(--btn-color)!important;
-  background-color: transparent!important;
-  color: var(--btn-color)!important;
+.btn-outlined {
+  border: 1px solid var(--btn-color) !important;
+  background-color: transparent !important;
+  color: var(--btn-color) !important;
 }
 
 .btn-outlined:hover {
-  color: var(--white-color)!important;
-  background: var(--primary-color)!important;
+  color: var(--btn-text) !important;
+  background: var(--primary-color) !important;
 }
 
 .btn-custom {
   font-family: "Raleway", sans-serif;
   text-transform: uppercase;
-  color: var(--white-color);
+  color: var(--btn-text);
   background-color: var(--primary-color);
   padding: 10px 20px;
   letter-spacing: 1px;
@@ -241,14 +247,14 @@ body::-webkit-scrollbar-thumb {
   border: 0;
 }
 
-.ul-limited{
+.ul-limited {
   display: flex;
   align-items: center;
   align-content: center;
   justify-content: space-between;
 }
 
-.mr-2{
+.mr-2 {
   margin-right: 10px;
 }
 .btn-custom:hover,
@@ -256,9 +262,18 @@ body::-webkit-scrollbar-thumb {
 .btn-custom.focus,
 .btn-custom:active,
 .btn-custom.active {
-  color: var(--white-color);
+  color: var(--btn-text);
   background-image: none;
   background-color: var(--btn-hover);
+}
+.btn:focus-visible {
+  outline: 3px solid var(--primary-text);
+  outline-offset: 3px;
+}
+.form-control {
+  color: var(--paragraph-color);
+  background-color: var(--surface-color);
+  border-color: var(--surface-border);
 }
 .btn:active,
 .btn.active {
@@ -283,7 +298,7 @@ a:focus,
   width: 100%;
   padding: 0;
   background-color: var(--background-color);
-  background: url(../img/bank-header.jpg) center center no-repeat;
+  background: url(../img/bout.jpg) center center no-repeat;
   -webkit-background-size: cover;
   -moz-background-size: cover;
   background-size: cover;
@@ -301,7 +316,7 @@ a:focus,
   margin: 0;
 }
 
-.intro .upp{
+.intro .upp {
   text-transform: uppercase;
   font-weight: 700;
 }
@@ -339,22 +354,24 @@ header .intro-text {
   -o-background-size: cover;
 }
 
-.intro2 img{
+.intro2 img {
   position: sticky;
 }
 .intro2 .overlay {
   background: var(--background-overlay);
 }
-.intro2 h1 {
+.intro2 h1,
+.intro2 h2 {
   font-family: "Raleway", sans-serif;
   color: var(--white-color);
   font-size: 50px;
   font-weight: 200;
   padding: 0;
   margin: 0;
+  text-transform: none;
 }
 
-.intro2 .upp{
+.intro2 .upp {
   text-transform: uppercase;
   font-weight: 700;
 }
@@ -383,10 +400,10 @@ header .intro2-text {
   align-items: center;
 }
 
-
 /* About Section */
 #about {
   padding: 100px 0;
+  background: var(--page-background);
 }
 #about h3 {
   font-size: 22px;
@@ -409,12 +426,12 @@ header .intro2-text {
   bottom: 0;
   left: 0;
 }
-#about p{
+#about p {
   font-family: "Montserrat", Sans-serif;
   font-size: 28px;
 }
 
-#about .paragraph{
+#about .paragraph {
   font-family: "Montserrat", Sans-serif;
   font-size: 15px;
 }
@@ -422,7 +439,7 @@ header .intro2-text {
 #about img {
   width: 520px;
   margin-top: 10px;
-  background: #fff;
+  background: var(--surface-color);
   border-right: 0;
 }
 
@@ -441,23 +458,24 @@ header .intro2-text {
   padding-right: 8px;
 }
 
-/* App Section */
-#app {
+/* Team Section */
+#team {
   padding: 10px 0;
+  background: var(--page-background);
 }
 
-#app h3 {
+#team h3 {
   font-size: 22px;
   margin: 0 0 20px;
 }
-#app h2 {
+#team h2 {
   position: relative;
   margin-bottom: 15px;
   padding-bottom: 15px;
   color: var(--primary-text);
   text-transform: none;
 }
-#app h2::after {
+#team h2::after {
   position: absolute;
   content: "";
   height: 4px;
@@ -465,21 +483,21 @@ header .intro2-text {
   bottom: 0;
   left: 0;
 }
-#app p{
+#team p {
   font-family: "Montserrat", Sans-serif;
-  font-size: 28px;
+  font-size: 16px;
 }
 
-#app img {
+#team img {
   margin-top: 10px;
-  background: #fff;
+  background: var(--surface-color);
   border-right: 0;
 }
 
 /* Gallery Section */
 #gallery {
   background: var(--background-gallery);
-  color: white;
+  color: var(--gallery-text);
 }
 
 #gallery h3 {
@@ -491,7 +509,7 @@ header .intro2-text {
   margin-bottom: 15px;
   padding-bottom: 15px;
   text-transform: none;
-  color: var(--white-color);
+  color: var(--gallery-text);
   font-family: "Montserrat", Sans-serif;
   font-size: 50px;
   font-weight: 100;
@@ -514,7 +532,7 @@ header .intro2-text {
 
 /* Features Section */
 #features {
-  background: #f6f6f6;
+  background: var(--surface-muted);
 }
 #features i.fa {
   font-size: 38px;
@@ -525,7 +543,7 @@ header .intro2-text {
   height: 100px;
   padding: 30px 0;
   border-radius: 50%;
-  background: linear-gradient(to right, #6372ff 0%, #5ca9fb 100%);
+  background: var(--features-icon-background);
   box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.05);
 }
 
@@ -533,7 +551,7 @@ header .intro2-text {
 #contact {
   padding: 100px 0 60px;
   background: var(--background-contact);
-  color: rgba(255, 255, 255, 0.75);
+  color: var(--on-dark-muted);
   bottom: 0;
   width: 100%;
 }
@@ -544,7 +562,7 @@ header .intro2-text {
   font-size: 16px;
 }
 #contact h2 {
-  color: var(--white-color);
+  color: var(--on-dark);
   margin-top: 10px;
   margin-bottom: 15px;
   padding-bottom: 15px;
@@ -552,14 +570,14 @@ header .intro2-text {
 #contact .section-title h2::after {
   position: absolute;
   content: "";
-  background: rgba(255, 255, 255, 0.3);
+  background: var(--on-dark-divider);
   height: 4px;
   width: 60px;
   bottom: 0;
   left: 30px;
 }
 #contact h3 {
-  color: var(--white-color);
+  color: var(--on-dark);
   margin-top: 80px;
   margin-bottom: 25px;
   padding-bottom: 20px;
@@ -575,11 +593,12 @@ header .intro2-text {
 #contact .btn-custom {
   margin: 30px 0;
   background: transparent;
-  border: 2px solid #fff;
+  color: var(--on-dark);
+  border: 2px solid var(--on-dark);
 }
 #contact .btn-custom:hover {
-  color: #1f386e;
-  background: #fff;
+  color: var(--btn-text);
+  background: var(--on-dark);
 }
 label {
   font-size: 12px;
@@ -594,9 +613,9 @@ label {
   font-size: 16px;
   line-height: 1.42857143;
   color: var(--paragraph-color);
-  background-color: var(--white-color);
+  background-color: var(--surface-color);
   background-image: none;
-  border: 1px solid #ddd;
+  border: 1px solid var(--surface-border);
   border-radius: 0;
   -webkit-box-shadow: none;
   box-shadow: none;
@@ -624,35 +643,34 @@ label {
 }
 
 #contact .contact-item span {
-  color: rgba(255, 255, 255, 1);
+  color: var(--on-dark);
   margin-bottom: 10px;
   display: block;
 }
 
 #contact a {
-  color: rgba(255, 255, 255, 0.75);
+  color: var(--on-dark-muted);
 }
 
-#contact a:hover{
-  color: white;
+#contact a:hover {
+  color: var(--on-dark);
 }
 
-#contact p{
+#contact p {
   margin: 0;
 }
 #contact .contact-item i.fa {
   margin-right: 10px;
 }
 
-.contact-info{
+.contact-info {
   display: flex;
-    flex-direction: row;
-    align-items: center;
-    gap: 35px;
-
+  flex-direction: row;
+  align-items: center;
+  gap: 35px;
 }
 #contact .social {
-  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  border-top: 1px solid var(--on-dark-divider);
   padding-top: 50px;
   margin-top: 50px;
   text-align: center;
@@ -666,18 +684,18 @@ label {
   width: 48px;
   height: 48px;
   padding: 12px 0;
-  border: 2px solid #fff;
+  border: 2px solid var(--on-dark);
   color: var(--white-color);
   border-radius: 50%;
   transition: all 0.3s;
 }
 #contact .social i.fa:hover {
   color: var(--primary-text);
-  background: #fff;
+  background: var(--on-dark);
 }
 /* Footer Section*/
 #footer {
-  background: #f6f6f6;
+  background: var(--surface-muted);
   padding: 30px 0;
   bottom: 0;
   width: 100%;
@@ -694,41 +712,41 @@ label {
 }
 
 @media (max-width: 768px) {
-
-  #gallery img, .about-text{
+  #gallery img,
+  .about-text {
     margin-top: 10%;
   }
 
-  .intro h1{
+  .intro h1 {
     font-size: xxx-large;
   }
 
-  #header .intro2-text{
+  #header .intro2-text {
     padding: 10%;
   }
 
-  #app .about-text{
+  #team .about-text {
     margin-top: 10%;
   }
 
-  .d-flex-start{
-   display: inline!important;
+  .d-flex-start {
+    display: inline !important;
   }
 
-  .d-flex{
-    display: inline!important;
+  .d-flex {
+    display: inline !important;
   }
 
   #about img {
     margin: 50px 0;
   }
 
- button.btn-custom{
+  button.btn-custom {
     width: 100%;
-    margin-right: 0!important;
+    margin-right: 0 !important;
   }
 
-  .nav.navbar-nav.navbar-right{
+  .nav.navbar-nav.navbar-right {
     display: flex;
     flex-direction: column;
     gap: 15px;
@@ -737,11 +755,11 @@ label {
   }
 }
 
-.styled-logo{
+.styled-logo {
   height: 9vh;
 }
 
-.d-flex{
+.d-flex {
   display: flex;
   align-items: center;
   align-content: center;
@@ -749,7 +767,7 @@ label {
   justify-content: center;
 }
 
-.d-flex-start{
+.d-flex-start {
   display: flex;
   align-items: flex-start;
   align-content: center;
@@ -761,18 +779,18 @@ label {
 #services {
   padding: 100px 0;
   background: var(--background-color);
-  color: var(--white-color);
+  color: var(--section-text);
 }
 #services .service-desc {
   margin: 10px 10px 20px;
 }
 #services h2 {
-  color: var(--white-text);
+  color: var(--section-text);
 }
 #services .section-title h2::after {
   position: absolute;
   content: "";
-  background: rgba(255, 255, 255, 0.3);
+  background: var(--section-divider);
   height: 4px;
   width: 60px;
   bottom: 0;
@@ -789,15 +807,15 @@ label {
 #services h3 {
   font-weight: bold;
   padding: 5px 0;
-  color: var(--white-color);
+  color: var(--section-text);
 }
 #services p {
-  color: rgba(255, 255, 255, 0.75);
+  color: var(--section-muted);
 }
 #services .service-desc {
   margin-bottom: 40px;
 }
 
-.w-100{
-  width: 100%!important;
+.w-100 {
+  width: 100% !important;
 }

@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 export const Contact = (props) => {
   
   return (
-    <div>
+    <footer>
       <div id="contact">
         <div className="container">
           <div className="col-md-12">
@@ -13,7 +13,7 @@ export const Contact = (props) => {
               </div>
               <div className="row">
                 <div className="col-md-3 col-xs-12">
-                <h5>K2IMOBANK LTDA</h5>
+                <h5>Sua empresa</h5>
                 <div className="contact-item">
                   <p> CNPJ {props.data ? props.data.line1.cnpj : "loading"} </p>
                 </div>
@@ -42,7 +42,7 @@ export const Contact = (props) => {
                 </div>
 
                 <div className="col-md-2 col-xs-12">
-                  <h5>Produtos</h5>
+                  <h5>Soluções</h5>
                   <div className="contact-item">
                     <a href={props.data ? props.data.products.link1 : '/'}> {props.data ? props.data.products.title1 : "loading"} </a>
                   </div>
@@ -61,7 +61,7 @@ export const Contact = (props) => {
                 </div>
 
                 <div className="col-md-2 col-xs-12">
-                  <h5>LGPD</h5>
+                  <h5>Informações</h5>
                   <div className="contact-item">
                     <a href={props.data ? props.data.lgpd.link1 : '/'}> {props.data ? props.data.lgpd.title1 : "loading"} </a>
                   </div>
@@ -123,11 +123,9 @@ export const Contact = (props) => {
       
       <div id="footer">
         <div className="container text-center">
-          <p>
-            &copy; Desenvolvido pela Metta Software house{" "}
-          </p>
+          <p>&copy; Lorem ipsum dolor sit amet.</p>
         </div>
       </div>
-    </div>
+    </footer>
   );
 };
