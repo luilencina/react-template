@@ -41,7 +41,7 @@ const App = () => {
 
   return (
     <div id="rootApp">
-      <BrowserRouter>
+      <BrowserRouter basename={process.env.PUBLIC_URL}>
         <Navigation theme={theme} onToggleTheme={toggleTheme} />
         <ScrollToHash />
         <Routes>

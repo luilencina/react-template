@@ -38,6 +38,12 @@ Para gerar a versão de produção:
 npm run build
 ```
 
+## 🚀 Publicação no GitHub Pages
+
+O workflow em `.github/workflows/deploy.yml` publica o site automaticamente quando há um push para `main`. Também é possível iniciar a publicação manualmente pela aba **Actions** do repositório.
+
+Na primeira configuração, em **Settings → Pages → Build and deployment**, selecione **GitHub Actions** como fonte de publicação. O workflow configura o caminho base do repositório e inclui um fallback para permitir abrir diretamente as rotas da aplicação.
+
 ## 🗺️ Rotas
 
 | Caminho | Página |
