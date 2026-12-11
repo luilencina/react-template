@@ -1,13 +1,23 @@
 import React, { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
-import { FiMenu, FiX, FiMoon, FiSun } from "react-icons/fi";
+import { FiMenu, FiX, FiMoon, FiSun, FiSliders } from "react-icons/fi";
 import { Button } from "../ui/button";
 
 const LINKS = [
-  { to: "/inicio#header", label: "Início" },
-  { to: "/inicio#about", label: "Sobre nós" },
-  { to: "/inicio#services", label: "Serviços" },
-  { to: "/inicio#contact", label: "Contato" },
+  { to: "/inicio#header", label: "Início", labelKey: "home" },
+  {
+    to: "/inicio#about",
+    label: "Sobre nós",
+    labelKey: "about",
+    section: "about",
+  },
+  {
+    to: "/inicio#services",
+    label: "Serviços",
+    labelKey: "services",
+    section: "services",
+  },
+  { to: "/inicio#contact", label: "Contato", labelKey: "contact" },
 ];
 
 const noCaps = { textTransform: "none" };
@@ -28,11 +38,27 @@ const useIsDesktop = (breakpoint = 768) => {
   return matches;
 };
 
-export const Navigation = ({ theme, onToggleTheme }) => {
+export const Navigation = ({
+  theme,
+  onToggleTheme,
+  brandName,
+  brandLogo,
+  sections = [],
+  menuLabels = {},
+  onOpenCustomizer,
+}) => {
   const [menuOpen, setMenuOpen] = useState(false);
   const closeMenu = () => setMenuOpen(false);
   const isDark = theme === "dark";
   const isDesktop = useIsDesktop();
+  const visibleSections = new Set(
+    sections
+      .filter((section) => section.visible)
+      .map((section) => section.type),
+  );
+  const navigationLinks = LINKS.filter(
+    ({ section }) => !section || visibleSections.has(section),
+  );
 
   const wrapStyle = {
     width: "100%",
@@ -87,7 +113,15 @@ export const Navigation = ({ theme, onToggleTheme }) => {
             onClick={closeMenu}
             style={brandStyle}
           >
-            Sua marca
+            {brandLogo ? (
+              <img
+                className="navbar-brand-logo"
+                src={brandLogo}
+                alt={brandName || "Sua marca"}
+              />
+            ) : (
+              brandName || "Sua marca"
+            )}
           </Link>
         </div>
 
@@ -97,7 +131,7 @@ export const Navigation = ({ theme, onToggleTheme }) => {
           style={collapseStyle}
         >
           <ul className="nav navbar-nav ul-limited" style={listStyle}>
-            {LINKS.map(({ to, label }) => (
+            {navigationLinks.map(({ to, label, labelKey }) => (
               <li key={to}>
                 <Link
                   to={to}
@@ -105,7 +139,7 @@ export const Navigation = ({ theme, onToggleTheme }) => {
                   onClick={closeMenu}
                   style={noCaps}
                 >
-                  {label}
+                  {menuLabels[labelKey] || label}
                 </Link>
               </li>
             ))}
@@ -117,6 +151,15 @@ export const Navigation = ({ theme, onToggleTheme }) => {
                 aria-pressed={isDark}
                 aria-label={isDark ? "Ativar tema claro" : "Ativar tema escuro"}
                 title={isDark ? "Tema claro" : "Tema escuro"}
+              />
+            </li>
+            <li>
+              <Button
+                variant="outlined"
+                icon={<FiSliders />}
+                onClick={onOpenCustomizer}
+                aria-label="Personalizar site"
+                title="Personalizar site"
               />
             </li>
           </ul>

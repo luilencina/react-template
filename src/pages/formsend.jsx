@@ -9,7 +9,7 @@ const initialState = {
   message: "",
 };
 
-const Formsend = () => {
+const Formsend = ({ data }) => {
   const [{ name, email, message }, setState] = useState(initialState);
   const handleChange = (e) => {
     const { name, value } = e.target;
@@ -47,7 +47,7 @@ const Formsend = () => {
             id="name"
             name="name"
             className="form-control"
-            placeholder="Seu nome"
+            placeholder={data.namePlaceholder}
             required
             onChange={handleChange}
           />
@@ -59,7 +59,7 @@ const Formsend = () => {
             id="message"
             className="form-control"
             rows="4"
-            placeholder="Sua mensagem"
+            placeholder={data.messagePlaceholder}
             required
             onChange={handleChange}
           ></textarea>
@@ -67,7 +67,7 @@ const Formsend = () => {
           </div>
           <div id="success"></div>
             <Button type="submit" size="lg" className="btn-custom">
-              Enviar mensagem
+              {data.submitLabel}
             </Button>
     </div>
         </div>

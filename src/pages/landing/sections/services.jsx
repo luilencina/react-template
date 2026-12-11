@@ -5,7 +5,7 @@ export const Services = (props) => {
     <section id="services" className="text-center" aria-labelledby="services-title">
       <div className="container">
         <div className="section-title">
-          <h2 id="services-title">Nossos serviços</h2>
+          <h2 id="services-title">{props.data.title}</h2>
         </div>
         <div className="row d-flex-start">
           {props.data

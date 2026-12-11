@@ -70,7 +70,7 @@ hr {
   width: 70px;
   text-align: center;
   position: relative;
-  background: #1e7a46;
+  background: var(--primary-color);
   margin-bottom: 20px;
   border: 0;
 }
@@ -323,7 +323,7 @@ a:focus,
 
 .intro h1 span {
   font-weight: 800;
-  color: #5ca9fb;
+  color: var(--primary-color);
 }
 .intro p {
   color: var(--white-color);
@@ -378,7 +378,7 @@ header .intro-text {
 
 .intro2 h1 span {
   font-weight: 800;
-  color: #5ca9fb;
+  color: var(--primary-color);
 }
 .intro2 p {
   color: var(--white-color);
@@ -587,7 +587,7 @@ header .intro2-text {
   padding-top: 20px;
 }
 #contact .text-danger {
-  color: #cc0033;
+  color: var(--error-color);
   text-align: left;
 }
 #contact .btn-custom {
@@ -708,7 +708,7 @@ label {
   color: var(--primary-text);
 }
 #footer a:hover {
-  border-bottom: 2px solid #608dfd;
+  border-bottom: 2px solid var(--primary-color);
 }
 
 @media (max-width: 768px) {

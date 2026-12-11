@@ -15,6 +15,7 @@
   --btn-color: #0f5c6e;
   --btn-hover: #1b7a8f;
   --btn-text: #ffffff;
+  --error-color: #cc0033;
   --white-color: #ffffff;
   --white-background: #ffffff;
   --surface-color: #ffffff;
@@ -46,6 +47,7 @@
   --btn-color: #5cc4d6;
   --btn-hover: #3fa7b8;
   --btn-text: #07252c;
+  --error-color: #ff8a8a;
   --white-color: #ffffff;
   --white-background: #252c2f;
   --surface-color: #1a2023;

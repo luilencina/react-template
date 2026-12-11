@@ -8,6 +8,7 @@ Landing page responsiva desenvolvida com React para apresentar uma marca, seus s
 - Navegação entre seções com rolagem suave e suporte a links diretos.
 - Menu adaptado para dispositivos móveis.
 - Alternância entre tema claro e escuro, com preferência salva no navegador.
+- Painel lateral para personalizar marca, logo, paletas de cores, textos, imagens e seções.
 - Componentes reutilizáveis, incluindo um botão configurável.
 - Conteúdo da landing page centralizado em JSON para facilitar a personalização.
 
@@ -55,11 +56,17 @@ Na primeira configuração, em **Settings → Pages → Build and deployment**, 
 ## 🎨 Personalização
 
 - **Textos e dados:** edite `src/data/data.json`.
-- **Cores dos temas:** ajuste as variáveis CSS em `public/css/theme.css`.
+- **Paleta inicial dos temas:** ajuste `DEFAULT_COLORS` em `src/data/siteCustomization.js`. `public/css/theme.css` contém os valores de fallback.
 - **Imagens:** substitua os arquivos em `public/img/` e atualize seus caminhos nos componentes.
 - **Seções e navegação:** consulte `src/pages/landing/sections/` e `src/components/layout/navigation.jsx`.
 
 O conteúdo inicial inclui textos e dados demonstrativos; substitua-os pelos materiais do seu projeto antes de publicar.
+
+### Personalizador do site
+
+Use o botão de controles ao lado do seletor de tema para abrir o painel recolhível. O editor oferece paletas independentes para os temas claro e escuro, organizadas por marca, fundos, textos, botões e camadas sobre imagens; também permite ajustar a opacidade dos overlays. É possível trocar marca, logo e imagens, editar textos e links, reordenar, ocultar, remover ou adicionar seções predefinidas e ajustar o enquadramento das imagens. As alterações são aplicadas na hora e salvas no armazenamento local do navegador. Imagens aceitas: PNG, JPG, WEBP ou GIF, com até 200 KB cada.
+
+Essas preferências ficam apenas no navegador em que foram feitas; elas não alteram os arquivos do projeto nem atualizam automaticamente o site publicado. Para publicar a personalização, aplique os mesmos valores aos arquivos do projeto e faça um novo deploy.
 
 ### Formulário de contato
 
