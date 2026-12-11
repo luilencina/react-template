@@ -9,8 +9,6 @@ export const Contact = ({ data, footer }) => {
         <div className="container">
           <div className="col-md-12">
             <div className="row">
-              <div className="section-title">
-              </div>
               <div className="row">
                 <div className="col-md-3 col-xs-12">
                 <h5>{data ? data.companyTitle : "Sua empresa"}</h5>

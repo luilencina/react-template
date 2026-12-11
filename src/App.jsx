@@ -39,9 +39,8 @@ const ScrollToHash = () => {
 
 const App = () => {
   const [theme, setTheme] = useState(() => {
-    return window.localStorage.getItem("landing-theme") === "dark"
-      ? "dark"
-      : "light";
+    const savedTheme = window.localStorage.getItem("landing-theme");
+    return savedTheme === "light" ? "light" : "dark";
   });
   const [customization, setCustomization] = useState(loadCustomization);
   const [customizerOpen, setCustomizerOpen] = useState(false);

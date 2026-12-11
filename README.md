@@ -5,6 +5,7 @@ Landing page responsiva desenvolvida com React para apresentar uma marca, seus s
 ## ✨ Destaques
 
 - Layout responsivo com seções de início, sobre, serviços, diferenciais, equipe, galeria e contato.
+- Identidade visual tech com hero ilustrado, superfícies em camadas, gradientes e cards de serviços.
 - Navegação entre seções com rolagem suave e suporte a links diretos.
 - Menu adaptado para dispositivos móveis.
 - Alternância entre tema claro e escuro, com preferência salva no navegador.
